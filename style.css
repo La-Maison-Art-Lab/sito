@@ -346,3 +346,19 @@ fieldset{border:0;padding:0;margin:0}
 .corso h3 a{text-decoration-thickness:3px;text-underline-offset:5px}
 .hero-figura.sola .polaroid{position:relative;left:auto;bottom:auto;width:100%;max-width:360px;--r:4deg;margin:24px auto 0}
 .hero-figura.sola .polaroid .duo{aspect-ratio:4/5}
+
+/* Telefono e tablet (30/11/2026): solo sotto i 900 px, il desktop resta uguale */
+.scorri-tel{display:none}
+@media (max-width:900px){
+  /* le note a mano «solo desktop» finivano sopra i titoli */
+  .gesso.solo-desk{display:none}
+  /* apertura della home: le tre polaroid in fila e più basse invece della pila alta */
+  .hero-figura.collage{height:auto;width:100%;display:flex;justify-content:center;align-items:flex-start;margin:36px auto 8px;padding:0 4px}
+  .hero-figura.collage .polaroid{position:relative;left:auto !important;right:auto !important;top:auto !important;width:36%;margin:0 -2.5%;padding:8px 8px 0}
+  .hero-figura.collage .polaroid:nth-of-type(2){margin-top:22px}
+  .hero-figura.collage .polaroid figcaption{font-size:.85rem;padding:8px 2px 12px;line-height:1.15}
+  .hero-figura.collage .timbro{display:none}
+  /* bacheca: avviso che le foto scorrono, al posto della nota a mano */
+  .scorri-tel{display:block;margin:10px 0 0;font-family:var(--mano);font-weight:600;font-size:1.2rem;color:var(--terra-scura)}
+  .bacheca{padding-bottom:24px}
+}
