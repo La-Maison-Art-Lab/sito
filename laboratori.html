@@ -17,6 +17,19 @@
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="stylesheet" href="style.css">
+<style>.duo.colore img{filter:none}.duo.colore::before,.duo.colore::after{display:none}
+.galleria-scuole{grid-template-columns:repeat(2,minmax(0,1fr));max-width:900px}.galleria-scuole .polaroid .duo{aspect-ratio:3/2}
+@media (max-width:760px){.galleria-scuole{grid-template-columns:minmax(0,1fr)}}
+.scheda .bottoni{margin-top:18px}.scheda .btn{font-size:1.15rem;min-height:46px;padding:8px 18px}
+.banda-scuole{display:flex;align-items:center;gap:22px;margin-top:34px;max-width:860px;background:var(--terra);color:var(--notte);border:3px solid var(--notte);box-shadow:8px 8px 0 var(--notte);padding:20px 26px;text-decoration:none;transform:rotate(-1deg);transition:transform .2s ease,box-shadow .2s ease}
+.banda-scuole:hover,.banda-scuole:focus-visible{transform:rotate(0deg) translate(-2px,-2px);box-shadow:10px 10px 0 var(--notte)}
+.banda-scuole-testo{display:flex;flex-direction:column;gap:6px}
+.banda-scuole-testo b{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1}
+.banda-scuole-testo span{font-size:1.05rem;text-decoration:underline;text-underline-offset:3px}
+.banda-scuole-freccia{font-family:var(--display);font-weight:900;font-size:3rem;line-height:1;margin-left:auto}
+@media (max-width:600px){.banda-scuole{padding:16px 18px;gap:12px}.banda-scuole-freccia{font-size:2.2rem}}
+@media (prefers-reduced-motion:reduce){.banda-scuole{transition:none}}
+@media (max-width:900px){.hero .gesso.solo-desk{display:none}}</style>
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><filter id="gesso"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="2.4"/></filter></svg>
@@ -27,32 +40,45 @@
 <nav class="menu" id="menu" aria-label="Principale"><a href="/">Home</a><a href="/corsi">Corsi</a><a href="/laboratori" aria-current="page">Laboratori</a><a href="/eventi">Eventi e saggi</a><a href="/chi-siamo">Chi siamo</a><a class="btn btn-prova" href="/prova">Prenota una prova</a></nav>
 </div></header>
 <main id="contenuto">
-<section class="hero"><p class="gesso solo-desk" style="right:9%;bottom:110px;color:var(--terra-scura);transform:rotate(-5deg)" aria-hidden="true">anche le maestre<br>si divertono.</p><div class="wrap">
+<section class="hero"><p class="gesso solo-desk" style="right:9%;top:150px;color:var(--terra-scura);transform:rotate(-5deg)" aria-hidden="true">anche le maestre<br>si divertono.</p><div class="wrap">
 <span class="etichetta">Laboratori</span>
 <h1>Oltre la<span class="riga2">lezione.</span></h1>
 <p class="lead">Percorsi di gruppo dentro e fuori dalla Maison: nelle scuole, sul palco e dove la musica incontra la tecnologia.</p>
+<a class="banda-scuole" href="/per-le-scuole">
+<span class="banda-scuole-testo"><b>Sei una scuola? O vorresti la musica nella classe di tuo figlio?</b>
+<span>Portiamo noi il cerchio, gli strumenti e un po&#x27; di sano rumore. Scopri i progetti per le scuole</span></span>
+<span class="banda-scuole-freccia" aria-hidden="true">→</span>
+</a>
 </div></section>
 
-<section class="sezione sezione-lilla"><div class="wrap due">
-<div><span class="etichetta">Scuole dell'infanzia e primarie</span><h2>Propedeutica musicale</h2>
-<p>Portiamo la musica nelle scuole con laboratori di propedeutica: ritmo, voce, ascolto e piccoli strumenti, attraverso il gioco. Ogni anno lavoriamo con diverse scuole di Milano e vogliamo arrivare a molte di più.</p>
-<p>Sei un insegnante o un dirigente? Trovi tutti i nostri progetti nella pagina <a href="/per-le-scuole">Per le scuole</a>, oppure scrivici: costruiamo il laboratorio insieme a voi.</p>
-<div class="bottoni"><a class="btn btn-wa" href="https://wa.me/393516861837?text=Ciao%21%20Lavoro%20in%20una%20scuola%20e%20vorrei%20informazioni%20sui%20laboratori%20di%20propedeutica%20musicale."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg> Parliamone su WhatsApp</a></div></div>
-<div class="sede-foto"><figure class="polaroid nastrino"><span class="duo"><img src="foto/mani-piano.jpg" alt="Mani sulla tastiera di un pianoforte" loading="lazy"></span><figcaption>si comincia dalle mani.</figcaption></figure></div>
+<section class="sezione"><div class="wrap">
+<span class="etichetta">Nelle scuole</span>
+<h2>Da quattro anni, in cerchio</h2>
+<div class="numeri">
+<div class="numero"><b>4 anni<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M2 10 Q 12 2 22 10 Q 32 18 42 10 Q 52 2 62 10 Q 72 18 82 10 Q 92 2 102 10 Q 112 18 122 10 Q 132 2 142 10 Q 152 18 162 10 Q 172 2 182 10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></b><span>nelle scuole di Milano e provincia</span></div>
+<div class="numero"><b>~10<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M2 10 Q 12 2 22 10 Q 32 18 42 10 Q 52 2 62 10 Q 72 18 82 10 Q 92 2 102 10 Q 112 18 122 10 Q 132 2 142 10 Q 152 18 162 10 Q 172 2 182 10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></b><span>scuole seguite ogni anno</span></div>
+<div class="numero"><b>~400<svg viewBox="0 0 200 18" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M2 10 Q 12 2 22 10 Q 32 18 42 10 Q 52 2 62 10 Q 72 18 82 10 Q 92 2 102 10 Q 112 18 122 10 Q 132 2 142 10 Q 152 18 162 10 Q 172 2 182 10" fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round"/></svg></b><span>bambini ogni anno nei nostri laboratori</span></div>
+</div>
+<div class="galleria galleria-scuole">
+<figure class="polaroid nastrino"><span class="duo colore"><img src="foto/propedeutica-cerchio.jpg" alt="Un laboratorio di propedeutica in una scuola dell&#x27;infanzia: bambini seduti in cerchio con piccoli strumenti e le schede del ritmo" loading="lazy"></span><figcaption>si suona in cerchio.</figcaption></figure>
+<figure class="polaroid nastrino"><span class="duo colore"><img src="foto/propedeutica-disegni.jpg" alt="Bambini in cerchio sul pavimento colorano le schede degli strumenti musicali, visti dall&#x27;alto" loading="lazy"></span><figcaption>gli strumenti, disegnati da loro.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="sezione sezione-lilla"><div class="wrap">
+<h2>Tre laboratori</h2>
+<div class="schede">
+<div class="scheda"><span class="adesivo">Nelle scuole</span><span class="eta">Bambini · 3–5 anni e primaria</span><h3>Propedeutica musicale</h3><p><strong>A tre anni è il momento migliore per innamorarsi della musica.</strong></p><p>Ritmo, voce, ascolto e piccoli strumenti, attraverso il gioco. Lo portiamo nelle scuole dell&#x27;infanzia e primarie con Tutti in cerchio, e costruiamo il laboratorio insieme agli insegnanti.</p><div class="bottoni"><a class="btn btn-prova" href="/per-le-scuole">I progetti per le scuole</a></div></div>
+<div class="scheda"><span class="adesivo lilla">Palco</span><span class="eta">In sede</span><h3>Corso di musical</h3><p><strong>Si canta. E si sta in scena.</strong></p><p>Canto, movimento e scena: si prepara uno spettacolo vero, insieme, dall&#x27;inizio alla fine. Età, giorni e orari: scrivici e ti raccontiamo tutto.</p><div class="bottoni"><a class="btn btn-prova" href="/prova">Chiedi informazioni</a></div></div>
+<div class="scheda"><span class="adesivo">In arrivo</span><span class="eta">In sede</span><h3>Intelligenza artificiale e musica</h3><p><strong>L&#x27;intelligenza artificiale non ha le mani. Tu sì.</strong></p><p>Un corso per capire cosa l&#x27;IA sa fare davvero con la musica, come usarla per comporre, produrre e studiare, e cosa resta insostituibilmente umano. Per le scuole c&#x27;è già il laboratorio «Dove finirà la musica?».</p><div class="bottoni"><a class="btn btn-wa" href="https://wa.me/393516861837?text=Ciao%21%20Avvisatemi%20quando%20parte%20il%20corso%20di%20intelligenza%20artificiale%20e%20musica."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg> Avvisami</a></div></div>
+</div>
 </div></section>
 
 <section class="sezione"><div class="wrap due">
-<div class="sede-foto"><figure class="polaroid nastrino"><span class="duo"><img src="foto/v-voce-foulard.jpg" alt="Una cantante con il foulard rosso canta al microfono" loading="lazy"></span><figcaption>si canta. e si sta in scena.</figcaption></figure></div>
-<div><span class="etichetta">Palco</span><h2>Corso di musical</h2>
-<p>Canto, movimento e scena: si prepara uno spettacolo vero, insieme, dall'inizio alla fine. Età, giorni e orari: scrivici e ti raccontiamo tutto.</p>
-<div class="bottoni"><a class="btn btn-prova" href="/prova">Chiedi informazioni</a></div></div>
-</div></section>
-
-<section class="sezione sezione-viola"><div class="wrap due">
-<div><span class="etichetta">In arrivo</span><h2>Intelligenza artificiale e musica</h2>
-<p>Un corso per capire cosa l'IA sa fare davvero con la musica, come usarla per comporre, produrre e studiare, e cosa resta insostituibilmente umano. Le date le annunciamo a breve: scrivici e ti avvisiamo per primo.</p>
-<div class="bottoni"><a class="btn btn-wa" href="https://wa.me/393516861837?text=Ciao%21%20Avvisatemi%20quando%20parte%20il%20corso%20di%20intelligenza%20artificiale%20e%20musica."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg> Avvisami quando parte</a></div></div>
-<div class="sede-foto"><figure class="polaroid nastrino"><span class="duo"><img src="foto/studio.jpg" alt="Una persona di spalle al computer in studio" loading="lazy"></span><figcaption>l'intelligenza artificiale non ha le mani. tu sì.</figcaption></figure></div>
+<div><span class="etichetta">Per insegnanti e dirigenti</span><h2>Lo costruiamo insieme</h2>
+<p>Propedeutica per l&#x27;infanzia, il musical della classe per primaria e medie, un laboratorio su musica e intelligenza artificiale per medie e superiori. Un solo referente, tempi da costruire con voi, in orario scolastico o al pomeriggio.</p>
+<div class="bottoni"><a class="btn btn-prova" href="/per-le-scuole">Scopri i progetti</a><a class="btn btn-wa" href="https://wa.me/393516861837?text=Ciao%21%20Lavoro%20in%20una%20scuola%20e%20vorrei%20informazioni%20sui%20laboratori%20di%20propedeutica%20musicale."><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M21 12a8.5 8.5 0 0 1-12.6 7.4L3 21l1.6-5.2A8.5 8.5 0 1 1 21 12z"/></svg> Parliamone su WhatsApp</a></div></div>
+<div class="sede-foto"><figure class="polaroid nastrino"><span class="duo colore"><img src="foto/propedeutica-schede.jpg" alt="L&#x27;insegnante seduta in cerchio con i bambini prepara le schede del ritmo" loading="lazy"></span><figcaption>il ritmo, prima delle parole.</figcaption></figure></div>
 </div></section>
 
 </main>
