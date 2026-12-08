@@ -1,0 +1,19 @@
+# Indirizzi del vecchio sito (WordPress, fino a luglio 2026) verso le pagine nuove.
+# Google li ha ancora in memoria: senza questi rimandi finiscono sulla pagina 404.
+/scuole                                   /per-le-scuole            301
+/scuole/                                  /per-le-scuole            301
+/che-cose-la-propedeutica-musicale        /per-le-scuole            301
+/che-cose-la-propedeutica-musicale/       /per-le-scuole            301
+/corsi-di-musica-milano                   /corsi                    301
+/corsi-di-musica-milano/                  /corsi                    301
+/corsi-di-musica-milano/corso-batteria    /lezioni-batteria-milano  301
+/corsi-di-musica-milano/corso-batteria/   /lezioni-batteria-milano  301
+/chi-siamo/                               /chi-siamo                301
+/about                                    /chi-siamo                301
+/contatti                                 /prova                    301
+/contatti/                                /prova                    301
+/biodanza                                 /laboratori               301
+/biodanza/                                /laboratori               301
+/blog                                     /eventi                   301
+/blog/                                    /eventi                   301
+/category/*                               /eventi                   301
