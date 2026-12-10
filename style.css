@@ -362,3 +362,12 @@ fieldset{border:0;padding:0;margin:0}
   .scorri-tel{display:block;margin:10px 0 0;font-family:var(--mano);font-weight:600;font-size:1.2rem;color:var(--terra-scura)}
   .bacheca{padding-bottom:24px}
 }
+/* fascia-link (laboratori, home) */
+.banda-scuole{display:flex;align-items:center;gap:22px;margin-top:34px;max-width:860px;background:var(--terra);color:var(--notte);border:3px solid var(--notte);box-shadow:8px 8px 0 var(--notte);padding:20px 26px;text-decoration:none;transform:rotate(-1deg);transition:transform .2s ease,box-shadow .2s ease}
+.banda-scuole:hover,.banda-scuole:focus-visible{transform:rotate(0deg) translate(-2px,-2px);box-shadow:10px 10px 0 var(--notte)}
+.banda-scuole-testo{display:flex;flex-direction:column;gap:6px}
+.banda-scuole-testo b{font-family:var(--display);font-weight:900;text-transform:uppercase;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1}
+.banda-scuole-testo span{font-size:1.05rem;text-decoration:underline;text-underline-offset:3px}
+.banda-scuole-freccia{font-family:var(--display);font-weight:900;font-size:3rem;line-height:1;margin-left:auto}
+@media (max-width:600px){.banda-scuole{padding:16px 18px;gap:12px}.banda-scuole-freccia{font-size:2.2rem}}
+@media (prefers-reduced-motion:reduce){.banda-scuole{transition:none}}
