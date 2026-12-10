@@ -371,3 +371,12 @@ fieldset{border:0;padding:0;margin:0}
 .banda-scuole-freccia{font-family:var(--display);font-weight:900;font-size:3rem;line-height:1;margin-left:auto}
 @media (max-width:600px){.banda-scuole{padding:16px 18px;gap:12px}.banda-scuole-freccia{font-size:2.2rem}}
 @media (prefers-reduced-motion:reduce){.banda-scuole{transition:none}}
+/* fascia «Regala la musica» in home (fino al 6/1/2027): attaccata all'apertura, staccata dal nastro */
+.fascia-regalo{margin-top:-56px;padding:0 0 64px}
+.fascia-regalo .banda-scuole{margin-top:0;max-width:1040px;padding:30px 38px;gap:28px}
+.fascia-regalo .banda-scuole-testo{gap:10px}
+.fascia-regalo .banda-scuole-testo b{font-size:clamp(1.9rem,4.2vw,3rem)}
+.fascia-regalo .banda-scuole-testo span{font-size:1.2rem}
+.fascia-regalo .banda-scuole-freccia{font-size:4rem}
+@media (max-width:600px){.fascia-regalo .banda-scuole{padding:22px 20px;gap:14px}.fascia-regalo .banda-scuole-testo span{font-size:1.05rem}.fascia-regalo .banda-scuole-freccia{font-size:2.6rem}}
+@media (max-width:900px){.fascia-regalo{margin-top:-40px;padding-bottom:48px}}
