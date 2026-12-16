@@ -380,3 +380,34 @@ fieldset{border:0;padding:0;margin:0}
 .fascia-regalo .banda-scuole-freccia{font-size:4rem}
 @media (max-width:600px){.fascia-regalo .banda-scuole{padding:22px 20px;gap:14px}.fascia-regalo .banda-scuole-testo span{font-size:1.05rem}.fascia-regalo .banda-scuole-freccia{font-size:2.6rem}}
 @media (max-width:900px){.fascia-regalo{margin-top:-40px;padding-bottom:48px}}
+
+/* banner A gennaio zero scuse (16/12/2026, togliere dopo il 24/1/2027) */
+.zero-scuse{background:var(--notte);color:var(--crema);padding:72px 0 80px;position:relative;overflow:hidden}
+.zero-scuse::after{content:"";position:absolute;right:-80px;top:-80px;width:260px;height:260px;border-radius:50%;border:3px dashed rgba(245,238,228,.18)}
+.zs-sopra{font-family:'Shantell Sans',cursive;font-weight:600;font-size:clamp(1.3rem,2.4vw,1.9rem);color:var(--lilla);margin:0 0 10px;transform:rotate(-1.5deg);transform-origin:left}
+.zs-sopra s{text-decoration:none;position:relative;color:var(--crema)}
+.zs-sopra s::after{content:"";position:absolute;left:-6%;right:-6%;top:52%;height:6px;background:var(--terra);border-radius:4px;transform:rotate(-6deg)}
+.zs-titolo{font-size:clamp(3.4rem,10vw,9.5rem);line-height:.86;color:var(--crema)}
+.zs-titolo em{font-style:normal;color:var(--terra);display:inline-block;transform:rotate(-3deg)}
+.zs-calendario{list-style:none;margin:40px 0 0;padding:0;display:grid;grid-template-columns:repeat(13,minmax(0,1fr));gap:8px}
+.zs-giorno{background:var(--crema);color:var(--notte);border:3px solid var(--crema);text-align:center;padding:8px 2px 10px;box-shadow:4px 4px 0 var(--terra);transform:rotate(var(--r,0deg))}
+.zs-giorno:nth-child(odd){--r:-2deg}.zs-giorno:nth-child(3n){--r:1.5deg}
+.zs-giorno span{display:block;font-family:var(--display);font-weight:700;font-size:.95rem;text-transform:uppercase;letter-spacing:.06em;color:var(--viola)}
+.zs-giorno b{display:block;font-family:var(--display);font-weight:900;font-size:clamp(1.6rem,3vw,2.6rem);line-height:1}
+.zs-giorno i{display:block;font-style:normal;font-size:1.4rem;line-height:1;color:var(--terra-scura)}
+.zs-off{background:transparent;color:rgba(245,238,228,.4);border-color:rgba(245,238,228,.25);box-shadow:none}
+.zs-off span{color:rgba(245,238,228,.4)}
+.zs-piede{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr) auto;gap:32px;align-items:center;margin-top:44px}
+.zs-testo{margin:0;font-size:1.2rem;max-width:34em}
+.zs-testo b{color:var(--terra)}
+.zs-scuse{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px 18px;font-family:'Shantell Sans',cursive;font-weight:600;font-size:1.2rem;color:var(--lilla)}
+.zs-scuse s{text-decoration-color:var(--terra);text-decoration-thickness:3px}
+.zs-btn{background:var(--terra);color:var(--notte);border-color:var(--crema);box-shadow:5px 5px 0 var(--crema);white-space:nowrap}
+.zs-btn:hover{color:var(--notte);transform:translate(-2px,-2px)}
+@media (max-width:900px){
+  .zero-scuse{padding:52px 0 60px}
+  .zs-calendario{grid-template-columns:repeat(7,minmax(0,1fr));gap:6px}
+  .zs-giorno span{font-size:.8rem}
+  .zs-piede{grid-template-columns:minmax(0,1fr);gap:22px}
+  .zs-btn{width:100%;white-space:normal}
+}
